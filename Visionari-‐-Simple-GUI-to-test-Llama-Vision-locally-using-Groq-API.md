@@ -113,7 +113,7 @@ Contact
 
 If you have any questions, feel free to contact the developer:
 
-Developer: Sandeep Bhardwaj
+Developer: vdefyn
 
 GitHub: [@sbhardwa](https://github.com/sbhardwa)
 
