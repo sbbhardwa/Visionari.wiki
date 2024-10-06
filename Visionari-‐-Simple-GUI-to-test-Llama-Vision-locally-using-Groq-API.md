@@ -1,6 +1,6 @@
 Welcome to the Visionari wiki!
 
-![](https://ibb.co/GC6nyP1)
+![](https://postimg.cc/kRdqJtwJ)
 
 Visionari - AI Image Analysis Tool Wiki
 
